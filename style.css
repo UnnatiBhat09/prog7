@@ -1,0 +1,59 @@
+body,h1,h2,p,li,h3{
+    padding :0;
+    margin : 0;
+}
+body{
+    font-family: Arial,sans-serif;
+    line-height: 1.6;
+}
+header{
+    display:flex;
+    text-align:center;
+    background-color: rgb(61, 36, 36);
+    color: azure;
+    padding:5rem;
+    justify-content: center;
+}
+main{
+    background-color: antiquewhite;
+    color: black;
+    display:flex;
+    justify-content: space-between;
+  
+  
+    padding:10rem;
+    margin: 10px;
+    
+   
+    
+}
+.profile{
+height: 20rem;
+display: flex;
+justify-content: space-between;
+}
+.photo{
+    display: flex;
+    justify-content: left;
+}
+.bio{
+    flex:5rem;
+    display: inline-block;
+    flex-direction: column;
+   
+}
+table{
+    display:block;
+    border: black;
+}
+footer{
+    background-color: rgb(44, 10, 10);
+    color: beige;
+    display:flex;
+    text-align:center;
+    padding:3rem;
+    justify-content: center;
+}
+
+ 
+
